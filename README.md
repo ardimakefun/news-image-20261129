@@ -35,7 +35,7 @@ directory (AP, Reuters, BBC, Al Jazeera, ABC, Xinhua, USGS).
 itself: its own PNG encoder (raw scanlines + `node:zlib` deflate + a
 hand-written CRC32 table), its own 5×7 bitmap font, a procedural RGB
 canvas, and one small pictogram per story. No network, no clock, no
-unseeded randomness — the output is fully deterministic (two runs produce
+unseeded randomness — the output is fully deterministic (three runs produce
 identical sha256).
 
 Run it:
